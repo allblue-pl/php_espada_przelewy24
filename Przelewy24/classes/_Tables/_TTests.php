@@ -14,6 +14,18 @@ use Override;
  *     Id: int,
  *     Info: mixed,
  * }
+ * @phpstan-type _T_TRPrzelewy24_Tests_Insert array{
+ *     Id: int,
+ *     Info: mixed,
+ * }
+ * @phpstan-type _T_TRPrzelewy24_Tests_Update array{
+ *     Id?: int,
+ *     Info?: mixed,
+ * }
+ * @phpstan-type _T_TRPrzelewy24_Tests_Variant array{
+ *     Id: int,
+ *     Info: mixed,
+ *     ...<string,mixed>}
  */
 class _TTests extends TTable {
     /**
@@ -22,6 +34,24 @@ class _TTests extends TTable {
      * @return _T_TRPrzelewy24_Tests
      */
     static public function AssertRow(array $row): array {
+        return $row;
+    }
+
+    /**
+     *
+     * @param _T_TRPrzelewy24_Tests_Insert $row
+     * @return _T_TRPrzelewy24_Tests_Insert
+     */
+    static public function AssertRow_Insert(array $row): array {
+        return $row;
+    }
+
+    /**
+     *
+     * @param _T_TRPrzelewy24_Tests_Update $row
+     * @return _T_TRPrzelewy24_Tests_Update
+     */
+    static public function AssertRow_Update(array $row): array {
         return $row;
     }
 

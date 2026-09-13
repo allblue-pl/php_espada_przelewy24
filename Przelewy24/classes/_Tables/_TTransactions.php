@@ -11,7 +11,7 @@ use Override;
 /**
  *
  * @phpstan-type _T_TRPrzelewy24_Transactions array{
- *     Id: int|null,
+ *     Id: float,
  *     MerchantId: int,
  *     PosId: int,
  *     Amount: float,
@@ -21,6 +21,39 @@ use Override;
  *     Paid: bool,
  *     Expires: float|null,
  * }
+ * @phpstan-type _T_TRPrzelewy24_Transactions_Insert array{
+ *     Id: float|null,
+ *     MerchantId: int,
+ *     PosId: int,
+ *     Amount: float,
+ *     Currency: string,
+ *     Token: string|null,
+ *     Result: string|null,
+ *     Paid: bool,
+ *     Expires: float|null,
+ * }
+ * @phpstan-type _T_TRPrzelewy24_Transactions_Update array{
+ *     Id?: float|null,
+ *     MerchantId?: int,
+ *     PosId?: int,
+ *     Amount?: float,
+ *     Currency?: string,
+ *     Token?: string|null,
+ *     Result?: string|null,
+ *     Paid?: bool,
+ *     Expires?: float|null,
+ * }
+ * @phpstan-type _T_TRPrzelewy24_Transactions_Variant array{
+ *     Id: float,
+ *     MerchantId: int,
+ *     PosId: int,
+ *     Amount: float,
+ *     Currency: string,
+ *     Token: string|null,
+ *     Result: string|null,
+ *     Paid: bool,
+ *     Expires: float|null,
+ *     ...<string,mixed>}
  */
 class _TTransactions extends TTable {
     /**
@@ -29,6 +62,24 @@ class _TTransactions extends TTable {
      * @return _T_TRPrzelewy24_Transactions
      */
     static public function AssertRow(array $row): array {
+        return $row;
+    }
+
+    /**
+     *
+     * @param _T_TRPrzelewy24_Transactions_Insert $row
+     * @return _T_TRPrzelewy24_Transactions_Insert
+     */
+    static public function AssertRow_Insert(array $row): array {
+        return $row;
+    }
+
+    /**
+     *
+     * @param _T_TRPrzelewy24_Transactions_Update $row
+     * @return _T_TRPrzelewy24_Transactions_Update
+     */
+    static public function AssertRow_Update(array $row): array {
         return $row;
     }
 
@@ -65,7 +116,7 @@ class _TTransactions extends TTable {
         parent::__construct($db, 'Przelewy24_Transactions', $tablePrefix);
 
         $this->setColumns([
-            'Id' => new Database\FInt(true, true), 
+            'Id' => new Database\FLong(true), 
             'MerchantId' => new Database\FInt(true, false), 
             'PosId' => new Database\FInt(true, false), 
             'Amount' => new Database\FFloat(true), 

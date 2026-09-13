@@ -15,6 +15,21 @@ use Override;
  *     Secret: string,
  *     CRC: string,
  * }
+ * @phpstan-type _T_TRPrzelewy24_TransactionSecrets_Insert array{
+ *     Id: int,
+ *     Secret: string,
+ *     CRC: string,
+ * }
+ * @phpstan-type _T_TRPrzelewy24_TransactionSecrets_Update array{
+ *     Id?: int,
+ *     Secret?: string,
+ *     CRC?: string,
+ * }
+ * @phpstan-type _T_TRPrzelewy24_TransactionSecrets_Variant array{
+ *     Id: int,
+ *     Secret: string,
+ *     CRC: string,
+ *     ...<string,mixed>}
  */
 class _TTransactionSecrets extends TTable {
     /**
@@ -23,6 +38,24 @@ class _TTransactionSecrets extends TTable {
      * @return _T_TRPrzelewy24_TransactionSecrets
      */
     static public function AssertRow(array $row): array {
+        return $row;
+    }
+
+    /**
+     *
+     * @param _T_TRPrzelewy24_TransactionSecrets_Insert $row
+     * @return _T_TRPrzelewy24_TransactionSecrets_Insert
+     */
+    static public function AssertRow_Insert(array $row): array {
+        return $row;
+    }
+
+    /**
+     *
+     * @param _T_TRPrzelewy24_TransactionSecrets_Update $row
+     * @return _T_TRPrzelewy24_TransactionSecrets_Update
+     */
+    static public function AssertRow_Update(array $row): array {
         return $row;
     }
 
