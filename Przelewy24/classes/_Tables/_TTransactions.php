@@ -111,6 +111,17 @@ class _TTransactions extends TTable {
     //     return $rows;
     // }
 
+    /**
+     *
+     * @param _T_TRPrzelewy24_Transactions_Variant $row
+     * @return _T_TRPrzelewy24_Transactions
+     */
+    static public function RawRow(MDatabase $db, array $row): array {
+        $table = new _TTransactions($db);
+
+        return $table->stripRow($row);
+    }
+
 
     public function __construct(MDatabase $db, $tablePrefix = 'p24_t') {
         parent::__construct($db, 'Przelewy24_Transactions', $tablePrefix);

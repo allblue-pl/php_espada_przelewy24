@@ -87,6 +87,17 @@ class _TTransactionSecrets extends TTable {
     //     return $rows;
     // }
 
+    /**
+     *
+     * @param _T_TRPrzelewy24_TransactionSecrets_Variant $row
+     * @return _T_TRPrzelewy24_TransactionSecrets
+     */
+    static public function RawRow(MDatabase $db, array $row): array {
+        $table = new _TTransactionSecrets($db);
+
+        return $table->stripRow($row);
+    }
+
 
     public function __construct(MDatabase $db, $tablePrefix = 'p24_ts') {
         parent::__construct($db, 'Przelewy24_TransactionSecrets', $tablePrefix);

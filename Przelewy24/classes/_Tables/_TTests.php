@@ -83,6 +83,17 @@ class _TTests extends TTable {
     //     return $rows;
     // }
 
+    /**
+     *
+     * @param _T_TRPrzelewy24_Tests_Variant $row
+     * @return _T_TRPrzelewy24_Tests
+     */
+    static public function RawRow(MDatabase $db, array $row): array {
+        $table = new _TTests($db);
+
+        return $table->stripRow($row);
+    }
+
 
     public function __construct(MDatabase $db, $tablePrefix = 'p24_tst') {
         parent::__construct($db, 'Przelewy24_Tests', $tablePrefix);
