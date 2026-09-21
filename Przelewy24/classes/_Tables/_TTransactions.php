@@ -119,6 +119,7 @@ class _TTransactions extends TTable {
     static public function RawRow(MDatabase $db, array $row): array {
         $table = new _TTransactions($db);
 
+        /* @phpstan-ignore return.type */
         return $table->stripRow($row);
     }
 

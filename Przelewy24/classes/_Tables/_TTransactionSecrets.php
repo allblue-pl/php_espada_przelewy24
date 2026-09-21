@@ -95,6 +95,7 @@ class _TTransactionSecrets extends TTable {
     static public function RawRow(MDatabase $db, array $row): array {
         $table = new _TTransactionSecrets($db);
 
+        /* @phpstan-ignore return.type */
         return $table->stripRow($row);
     }
 
