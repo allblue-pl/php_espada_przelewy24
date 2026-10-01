@@ -11,7 +11,7 @@ use Override;
 /**
  *
  * @phpstan-type _T_TRPrzelewy24_Transactions array{
- *     Id: float,
+ *     Id: int,
  *     MerchantId: int,
  *     PosId: int,
  *     Amount: float,
@@ -19,10 +19,10 @@ use Override;
  *     Token: string|null,
  *     Result: string|null,
  *     Paid: bool,
- *     Expires: float|null,
+ *     Expires: int|null,
  * }
  * @phpstan-type _T_TRPrzelewy24_Transactions_Insert array{
- *     Id: float|null,
+ *     Id: int|null,
  *     MerchantId: int,
  *     PosId: int,
  *     Amount: float,
@@ -30,10 +30,10 @@ use Override;
  *     Token: string|null,
  *     Result: string|null,
  *     Paid: bool,
- *     Expires: float|null,
+ *     Expires: int|null,
  * }
  * @phpstan-type _T_TRPrzelewy24_Transactions_Update array{
- *     Id?: float|null,
+ *     Id?: int|null,
  *     MerchantId?: int,
  *     PosId?: int,
  *     Amount?: float,
@@ -41,10 +41,10 @@ use Override;
  *     Token?: string|null,
  *     Result?: string|null,
  *     Paid?: bool,
- *     Expires?: float|null,
+ *     Expires?: int|null,
  * }
  * @phpstan-type _T_TRPrzelewy24_Transactions_Variant array{
- *     Id: float,
+ *     Id: int,
  *     MerchantId: int,
  *     PosId: int,
  *     Amount: float,
@@ -52,7 +52,7 @@ use Override;
  *     Token: string|null,
  *     Result: string|null,
  *     Paid: bool,
- *     Expires: float|null,
+ *     Expires: int|null,
  *     ...<string,mixed>}
  */
 class _TTransactions extends TTable {
