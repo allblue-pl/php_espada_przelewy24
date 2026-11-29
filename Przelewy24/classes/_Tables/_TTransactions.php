@@ -57,7 +57,6 @@ use Override;
  */
 class _TTransactions extends TTable {
     /**
-     *
      * @param _T_TRPrzelewy24_Transactions $row
      * @return _T_TRPrzelewy24_Transactions
      */
@@ -66,7 +65,6 @@ class _TTransactions extends TTable {
     }
 
     /**
-     *
      * @param _T_TRPrzelewy24_Transactions_Insert $row
      * @return _T_TRPrzelewy24_Transactions_Insert
      */
@@ -75,7 +73,6 @@ class _TTransactions extends TTable {
     }
 
     /**
-     *
      * @param _T_TRPrzelewy24_Transactions_Update $row
      * @return _T_TRPrzelewy24_Transactions_Update
      */
@@ -84,7 +81,6 @@ class _TTransactions extends TTable {
     }
 
     /**
-     *
      * @param list<_T_TRPrzelewy24_Transactions> $rows
      * @return list<_T_TRPrzelewy24_Transactions>
      */
@@ -93,7 +89,6 @@ class _TTransactions extends TTable {
     }
 
     // /**
-    //  *
     //  * @param array|null $row
     //  * @return _T_TRPrzelewy24_Transactions|null
     //  */
@@ -112,7 +107,6 @@ class _TTransactions extends TTable {
     // }
 
     /**
-     *
      * @param _T_TRPrzelewy24_Transactions_Variant $row
      * @return _T_TRPrzelewy24_Transactions
      */

@@ -29,7 +29,6 @@ use Override;
  */
 class _TTests extends TTable {
     /**
-     *
      * @param _T_TRPrzelewy24_Tests $row
      * @return _T_TRPrzelewy24_Tests
      */
@@ -38,7 +37,6 @@ class _TTests extends TTable {
     }
 
     /**
-     *
      * @param _T_TRPrzelewy24_Tests_Insert $row
      * @return _T_TRPrzelewy24_Tests_Insert
      */
@@ -47,7 +45,6 @@ class _TTests extends TTable {
     }
 
     /**
-     *
      * @param _T_TRPrzelewy24_Tests_Update $row
      * @return _T_TRPrzelewy24_Tests_Update
      */
@@ -56,7 +53,6 @@ class _TTests extends TTable {
     }
 
     /**
-     *
      * @param list<_T_TRPrzelewy24_Tests> $rows
      * @return list<_T_TRPrzelewy24_Tests>
      */
@@ -65,7 +61,6 @@ class _TTests extends TTable {
     }
 
     // /**
-    //  *
     //  * @param array|null $row
     //  * @return _T_TRPrzelewy24_Tests|null
     //  */
@@ -84,7 +79,6 @@ class _TTests extends TTable {
     // }
 
     /**
-     *
      * @param _T_TRPrzelewy24_Tests_Variant $row
      * @return _T_TRPrzelewy24_Tests
      */
