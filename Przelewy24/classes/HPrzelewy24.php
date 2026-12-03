@@ -59,9 +59,9 @@ class HPrzelewy24 {
             'Token' => null,
             'Result' => null,
             'Paid' => false,
-            'Expires' => E\Config::IsType('dev') ? HDate::GetTime() + 
-                    HDate::Span_Minute * 1 : HDate::GetTime() + 
-                    HDate::Span_Minute * $transactionInfo["timeLimit"],
+            'Expires' => $transactionInfo["timeLimit"] === 0 ? null : 
+                    HDate::GetTime() + (HDate::Span_Minute * 
+                    $transactionInfo["timeLimit"]),
         ];
         if (!$tTransactions->update([ $rTransaction ])) {
             $error = 'Cannot update transactions.';
